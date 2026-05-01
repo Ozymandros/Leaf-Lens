@@ -1,0 +1,39 @@
+{
+  "name": "LeafLens (Flutter)",
+  "image": "cirrusci/flutter:3.19.6",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "dart-code.dart-code",
+        "dart-code.flutter",
+        "nash.awesome-flutter-snippets",
+        "localizely.flutter-intl",
+        "usernamehw.errorlens",
+        "editorconfig.editorconfig"
+      ],
+      "settings": {
+        "dart.lineLength": 80,
+        "dart.previewFlutterUiGuides": true,
+        "editor.formatOnSave": true,
+        "editor.codeActionsOnSave": {
+          "source.fixAll": "explicit"
+        },
+        "[dart]": {
+          "editor.defaultFormatter": "dart-code.dart-code",
+          "editor.formatOnSave": true,
+          "editor.selectionHighlight": false,
+          "editor.suggest.snippetsPreventQuickSuggestions": false,
+          "editor.suggestSelection": "first",
+          "editor.tabCompletion": "onlySnippets",
+          "editor.wordBasedSuggestions": "off"
+        }
+      }
+    }
+  },
+  "features": {
+    "ghcr.io/devcontainers/features/git:1": {},
+    "ghcr.io/devcontainers/features/common-utils:2": {}
+  },
+  "postCreateCommand": "flutter pub get",
+  "remoteUser": "vscode"
+}

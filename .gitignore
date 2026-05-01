@@ -1,0 +1,76 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# VS Code related
+.vscode/
+
+# Flutter/Dart specific
+.dart_tool/
+.packages
+build/
+*.jovial_dart_log
+
+# Android related
+android/.gradle/
+android/app/build/
+android/app/.cxx/
+android/local.properties
+android/key.properties
+*.apk
+*.aab
+*.jks
+*.keystore
+
+# iOS/XCode related
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Runner.xcworkspace/xcuserdata/
+*.ipa
+*.xcarchive
+
+# Web related
+web/deploy/
+
+# macOS related
+macos/Pods/
+macos/Flutter/Flutter.framework
+macos/Flutter/Flutter.podspec
+
+# Windows related
+windows/flutter/ephemeral/
+
+# Linux related
+linux/flutter/ephemeral/
+
+# Coverage
+coverage/
+
+# Environment
+.env
+.env.*
+*.env
+
+# Test Hive data
+test/hive_test_data/
+
+# Generated files (kept in source control but listed for clarity)
+# *.g.dart — keep in VCS (part files)
+# *.freezed.dart — keep in VCS
+# *.mocks.dart — keep in VCS

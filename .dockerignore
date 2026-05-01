@@ -1,0 +1,25 @@
+.git
+.gitignore
+
+.dart_tool/
+build/
+.packages
+
+android/.gradle/
+android/app/build/
+android/local.properties
+
+ios/Pods/
+ios/.symlinks/
+
+test/hive_test_data/
+
+.vscode/
+.idea/
+
+.env
+*.env
+
+# macOS
+.DS_Store
+Thumbs.db
